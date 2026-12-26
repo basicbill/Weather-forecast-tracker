@@ -267854,6 +267854,636 @@
         "temp_low": false,
         "precip": true
       }
+    },
+    {
+      "location": "KMIA",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 73.3,
+        "temp_low": 46.8,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 73.6,
+        "temp_low": 51.0,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KMIA",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 72.5,
+        "temp_low": 54.8,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 73.6,
+        "temp_low": 51.0,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KOMA",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 42.8,
+        "temp_low": 32.2,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 38.3,
+        "temp_low": 27.7,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KLAX",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 67.0,
+        "temp_low": 46.3,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 68.3,
+        "temp_low": 45.5,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KDFW",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 68.0,
+        "temp_low": 48.2,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 67.7,
+        "temp_low": 46.4,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KBOS",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 42.0,
+        "temp_low": 32.0,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 43.8,
+        "temp_low": 32.1,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KPHX",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 66.1,
+        "temp_low": 51.3,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 69.4,
+        "temp_low": 38.3,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KORD",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 37.2,
+        "temp_low": 32.2,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 40.0,
+        "temp_low": 32.9,
+        "precip": 0.016
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KDEN",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 41.6,
+        "temp_low": 26.0,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 40.3,
+        "temp_low": 28.0,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KMIA",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 75.7,
+        "temp_low": 67.9,
+        "precip": 0.106
+      },
+      "actual": {
+        "temp_high": 73.6,
+        "temp_low": 51.0,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": false
+      }
+    },
+    {
+      "location": "KLAX",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 69.7,
+        "temp_low": 56.1,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 68.3,
+        "temp_low": 45.5,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KDFW",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 64.7,
+        "temp_low": 46.3,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 67.7,
+        "temp_low": 46.4,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KDFW",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 66.2,
+        "temp_low": 41.9,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 67.7,
+        "temp_low": 46.4,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KOMA",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 42.1,
+        "temp_low": 30.3,
+        "precip": 0.049
+      },
+      "actual": {
+        "temp_high": 38.3,
+        "temp_low": 27.7,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KPDX",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 42.4,
+        "temp_low": 37.8,
+        "precip": 0.059
+      },
+      "actual": {
+        "temp_high": 48.6,
+        "temp_low": 41.0,
+        "precip": 0.531
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": false,
+        "precip": false
+      }
+    },
+    {
+      "location": "KBIS",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 43.0,
+        "temp_low": 25.9,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 38.5,
+        "temp_low": 22.8,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KORD",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 41.1,
+        "temp_low": 33.2,
+        "precip": 0.055
+      },
+      "actual": {
+        "temp_high": 40.0,
+        "temp_low": 32.9,
+        "precip": 0.016
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KDEN",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 45.8,
+        "temp_low": 30.7,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 40.3,
+        "temp_low": 28.0,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KBOS",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 46.3,
+        "temp_low": 34.7,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 43.8,
+        "temp_low": 32.1,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KDEN",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 40.5,
+        "temp_low": 23.4,
+        "precip": 0.106
+      },
+      "actual": {
+        "temp_high": 40.3,
+        "temp_low": 28.0,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": false
+      }
+    },
+    {
+      "location": "KPHX",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 64.7,
+        "temp_low": 49.6,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 69.4,
+        "temp_low": 38.3,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KOMA",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 36.6,
+        "temp_low": 28.4,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 38.3,
+        "temp_low": 27.7,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KORD",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 43.9,
+        "temp_low": 31.2,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 40.0,
+        "temp_low": 32.9,
+        "precip": 0.016
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KBIS",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 38.5,
+        "temp_low": 18.3,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 38.5,
+        "temp_low": 22.8,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KPHX",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 71.9,
+        "temp_low": 34.9,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 69.4,
+        "temp_low": 38.3,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KBIS",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 39.3,
+        "temp_low": 17.1,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 38.5,
+        "temp_low": 22.8,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KBOS",
+      "forecast_date": "2026-12-19",
+      "target_date": "2026-12-26",
+      "lead_time_days": 7,
+      "forecasted": {
+        "temp_high": 42.5,
+        "temp_low": 34.9,
+        "precip": 0.008
+      },
+      "actual": {
+        "temp_high": 43.8,
+        "temp_low": 32.1,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KPDX",
+      "forecast_date": "2026-12-25",
+      "target_date": "2026-12-26",
+      "lead_time_days": 1,
+      "forecasted": {
+        "temp_high": 46.3,
+        "temp_low": 41.3,
+        "precip": 0.725
+      },
+      "actual": {
+        "temp_high": 48.6,
+        "temp_low": 41.0,
+        "precip": 0.531
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": true,
+        "precip": true
+      }
+    },
+    {
+      "location": "KLAX",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 67.1,
+        "temp_low": 55.5,
+        "precip": 0.0
+      },
+      "actual": {
+        "temp_high": 68.3,
+        "temp_low": 45.5,
+        "precip": 0.0
+      },
+      "accuracy": {
+        "temp_high": true,
+        "temp_low": false,
+        "precip": true
+      }
+    },
+    {
+      "location": "KPDX",
+      "forecast_date": "2026-12-23",
+      "target_date": "2026-12-26",
+      "lead_time_days": 3,
+      "forecasted": {
+        "temp_high": 42.4,
+        "temp_low": 38.0,
+        "precip": 0.606
+      },
+      "actual": {
+        "temp_high": 48.6,
+        "temp_low": 41.0,
+        "precip": 0.531
+      },
+      "accuracy": {
+        "temp_high": false,
+        "temp_low": true,
+        "precip": true
+      }
     }
   ]
 }
